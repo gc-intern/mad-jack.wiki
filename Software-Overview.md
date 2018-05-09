@@ -39,7 +39,7 @@ IFTTT (If This Then That) is a web service that provides a platform for inter-co
 Amazon Alexa is a popular virtual assistant providing voice-activated functionality to a variety of services and devices. It requires the user to register for a free Amazon account for use. It runs off of Amazon's Echo devices and needs internet access. Alexa support is provided by most newer IoT devices.
 
 ## Elasticsearch
-![](https://upload.wikimedia.org/wikipedia/en/thumb/f/f4/Elasticsearch_logo.svg/512px-Elasticsearch_logo.svg.png)
+![](https://www.elastic.co/assets/blt6050efb80ceabd47/elastic-logo%20(2).svg)
 
 Elasticsearch is a powerful, cross-platform, free and open source search engine used to query documents in near real time. It's based off the earlier Lucene search engine and is one of the most popular open source search engine and is used by many tech companies, namely Facebook, Adobe, Netflix, and Github. It's operated from an HTTP web interface. In the safe house project, Elasticsearch was deployed in a Docker container.
 * **Download:** https://www.elastic.co/downloads/elasticsearch
