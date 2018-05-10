@@ -1,6 +1,6 @@
 * [Home](https://github.com/gc-intern/mad-jack/wiki)
-* [Device Overview](https://github.com/gc-intern/mad-jack/wiki/Device-Overview)
 * [Communication Protocols](https://github.com/gc-intern/mad-jack/wiki/Communication-Protocols)
+* [Device Overview](https://github.com/gc-intern/mad-jack/wiki/Device-Overview)
 * [Software Overview](https://github.com/gc-intern/mad-jack/wiki/Software-Overview)
 * [Hardware Requirements](https://github.com/gc-intern/mad-jack/wiki/Hardware-Requirements)
 * [Setup](https://github.com/gc-intern/mad-jack/wiki/Setup)
