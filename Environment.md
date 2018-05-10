@@ -169,3 +169,7 @@ Then run `sudo apt-get install docker-ce` again.
 Sample output: 
 
 ![](https://github.com/gc-intern/mad-jack/blob/master/d-sample-out.png)
+
+## Git
+If you haven't already, install Git with:
+`sudo apt-get install git-all`
