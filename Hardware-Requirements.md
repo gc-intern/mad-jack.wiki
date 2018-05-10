@@ -23,8 +23,11 @@ Requirements may change depending on the container application being used. Gener
 * CPU: Intel i7-7820HK 8-core @ 3.9 GHz
 * Memory: 32GB RAM
 * GPU: NVIDIA GeForce GTX 1070 Movile
-* OS: Pop!_OS 17.10 (Artful Aardvark) x86_64
+* OS: Pop!OS 17.10 (Artful Aardvark) x86_64
 
-### NVIDIA TX-2
-
+### NVIDIA Jetson TX-2
+* CPU: 64-bit Denver 2 and A57 CPUs
+* Memory: 32GB RAM
+* GPU: NVIDIA Pascal, 256 CUDA cores
+* OS: Ubuntu 16.04 LTS
 
