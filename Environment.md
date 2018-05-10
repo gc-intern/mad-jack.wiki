@@ -1,4 +1,4 @@
-Many tools used in this project are cross-platform, and users have many choices of software and hardware configurations that will have the same capabilities as the system used in the safe house. The following pages will walk through the setup and configuration of our operating environment. Using open source-platforms will yield more consistent results. The operating systems used in this instance were PopOS! and Ubuntu 16.04. 
+Many tools used in this project are cross-platform, and users have many choices of software and hardware configurations that will have the same capabilities as the system used in the safe house. The following pages will walk through the setup and configuration of our operating environment. The operating systems used in this instance were PopOS! 17.10 and Ubuntu 16.04. 
 
 ## Ubuntu Installation
 The Ubuntu version used in this project is 16.04. Canonical has since released a new LTS version, 18.04 (Bionic Beaver). As of this writing, it's believed that there are no compatibility issues between the two releases for the purposes of this project.
@@ -91,7 +91,7 @@ With your formatted Pop!OS installation drive still inserted:
 ## Update
 Once you have either Ubuntu or Pop!OS installed, it's a good idea to install updates.
 1. Click **Activities** in the upper left corner.
-2. In the pop-in dashboard, choose **Terminal**.
+2. In the pop-in dashboard, type **Terminal** in the search bar and click on the icon to open a Terminal window. You can also drag the icon to keep in your Favorites on the left.
 3. Enter the following commands:
 
 `sudo apt-get install update`
@@ -100,7 +100,72 @@ Once you have either Ubuntu or Pop!OS installed, it's a good idea to install upd
 
 
 ## Docker
-Docker is virtualization software used to rapidly deploy applications. For the purposes of replicating our safe house configuration, you will need to install Docker. The process is the same whether you install Ubuntu or PopOS!.
+Docker is virtualization software used to rapidly deploy applications. For the purposes of replicating our safe house configuration, you will need to install Docker. The process is the same whether you install Ubuntu or PopOS!. We'll be using Docker Community Edition for this project. There are a few installation methods, but the most recommended is installation from Docker's repository.
+
+### Setting up Docker's Repository
+1. Click **Activities** in the top left corner, and open a **Terminal** window.
+2. Update your package index by entering:
+
+`sudo apt-get update`
+
+3. Enable repository usage over HTTPS by entering the following command (enter 'y' when prompted):
+
+```
+sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    software-properties-common
+```
+
+4. Include Docker's GPG key so that APT can authenticate Docker packages:
+
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+5. Now add the external stable Docker repository to the APT package manager:
+
+```
+sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable" 
+```
+
+### Installation
+Now that APT is configured to use Docker's repo, installation is simple.
+1. Update the package index with:
+
+`sudo apt-get update`
+
+2. Install Docker Community Edition with:
+
+`sudo apt-get install docker-ce`
+
+**Note:** If you encounter an error **E: Package 'docker-ce' has no installation candidate**
+please refer to step 5 in the previous section, and replace **$(lsb_release -cs)** with the version name depending on your OS version number:
 
 
-## Dependencies
+| Ubuntu/Pop!OS Version  | Name |
+| ------------- | ------------- |
+| 16.04  | **xenial**  |
+| 17.10  | **artful** |
+| 18.04  | **bionic**  |
+
+Example for 18.04:
+```
+sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   bionic \
+   stable" 
+```
+
+Then run `sudo apt-get install docker-ce` again.
+
+ 
+3. You can verify correct installation by entering:
+
+`sudo docker run hello-world`
+
+Sample output: 
+
+![](https://github.com/gc-intern/mad-jack/blob/master/d-sample-out.png)
