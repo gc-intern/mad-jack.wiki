@@ -22,7 +22,7 @@ Requirements may change depending on the container application being used. Gener
 ### System76 Oryx Pro
 * CPU: Intel i7-7820HK 8-core @ 3.9 GHz
 * Memory: 32GB RAM
-* GPU: NVIDIA GeForce GTX 1070 Movile
+* GPU: NVIDIA GeForce GTX 1070 Mobile
 * OS: Pop!OS 17.10 (Artful Aardvark) x86_64
 
 ### NVIDIA Jetson TX-2
