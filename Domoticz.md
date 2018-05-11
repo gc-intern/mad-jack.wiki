@@ -15,3 +15,10 @@ sudo docker build .
 ```
 
 This may take a few minutes.
+4. Navigate your web browser to localhost:8080 to access the Domoticz dashboard.
+
+## Local Installation
+1. Download Domoticz tar file [here](https://releases.domoticz.com/releases/release/domoticz_linux_x86_64.tgz).
+2. Extract the contents and navigate to its directory.
+3. Start Domoticz by running Domoticz.sh
+4. Navigate your web browser to localhost:8080 ti access the Domoticz dashboard.
