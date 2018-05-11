@@ -170,6 +170,15 @@ Sample output:
 
 ![](https://github.com/gc-intern/mad-jack/blob/master/d-sample-out.png)
 
+4. Install docker-compose with the following commands
+```
+sudo curl -L https://github.com/docker/compose/releases/download/1.21.2/docker-compose-$(uname -s)-$(uname -m) -o /usr/local/bin/docker-compose
+```
+
+```
+sudo chmod +x /usr/local/bin/docker-compose
+```
+
 ## Git
 If you haven't already, install Git with:
 `sudo apt-get install git-all`
