@@ -3,8 +3,8 @@ Many tools used in this project are cross-platform, and users have many choices 
 ## Ubuntu Installation
 The Ubuntu version used in this project is 16.04. Canonical has since released a new LTS version, 18.04 (Bionic Beaver). As of this writing, it's believed that there are no compatibility issues between the two releases for the purposes of this project.
 
-### Download Ubuntu 16.04 and Create Bootable Installation Media
-* Download the installation disk image [here](http://releases.ubuntu.com/16.04.4/). Choose the appropriate (64-bit or 32-bit) image for your computer.
+### Download Ubuntu 16.04/Pop!OS and Create Bootable Installation Media
+* Download the [Ubuntu](http://releases.ubuntu.com/16.04.4/) or [Pop! OS](https://system76.com/pop) disk image. Choose the appropriate (64-bit or 32-bit) option for your computer.
 * Create a bootable USB drive.
 
 **From Windows**
@@ -31,61 +31,20 @@ The Ubuntu version used in this project is 16.04. Canonical has since released a
 5. In the resulting pop-up menu, choose a volume name, and ensure the format is set to **MS-DOS (FAT)** and the scheme is set to **GUID Partition Map**. Then click **Erase** on the bottom right of the window.
 6. Download, install, and run [Etcher](https://etcher.io/).
 ![](https://tutorials.ubuntu.com/es6-bundled/src/codelabs/tutorial-create-a-usb-stick-on-macos/img/3bb88ce0bc88abb3.png)
-7. Click **Select image** and navigate to the Ubuntu image download location. Click **Select drive** and choose your USB storage device. Click **Flash!** and follow the on-screen prompts to create your bootable Ubuntu installation drive.
+7. Click **Select image** and navigate to the Linux image download location. Click **Select drive** and choose your USB storage device. Click **Flash!** and follow the on-screen prompts to create your bootable Linux installation drive.
 
 ***
-### Install Ubuntu 16.04. 
+### Install Ubuntu 16.04 or Pop! OS 
 **This process will erase the storage contents of the host computer.** You must have at least 25GB of storage space.
 
 With your formatted Ubuntu installation drive still inserted:
 1. Restart your computer.
 2. **On a Mac**, hold down the **Option/alt (⌥)** key while the computer starts. You'll be presented with a selection of storage media to choose from. Select the your USB drive, usually labeled **EFI Boot** and with a gold/white icon.
 
-   **On a PC**, hold down **F12** while your computer starts. You'll be presented with a list of storage media to choose from, so select your USB drive. Note: The manufacturer of your computer determines the appropriate key to hold down to reach the boot selection menu. If F12 does not work, please consult your computer's manual to find the right key.
-3. Follow the on-screen prompts to select the appropriate installation options for your computer. The Ubuntu installation will guide you through the process, typically 10 minutes.
+   **On a PC**, hold down **F12** while your computer starts. You'll be presented with a list of storage media to choose from, so select your USB drive. 
+**Note:** The manufacturer of your computer determines the appropriate key to hold down to reach the boot selection menu. If F12 does not work, please consult your computer's manual to find the right key.
 
-## Pop!OS Installation
-Pop!OS is a Linux distribution by System76 based off of Ubuntu.
-* Download the installation disk image [here](https://system76.com/pop). Choose the appropriate (64-bit or 32-bit) image for your computer.
-* Create a bootable USB drive.
-
-**From Windows**
-1. Connect a USB drive to your computer. **Its contents will be erased during this process.** It must be at least 2GB in storage capacity.
-2. Download and run [Rufus](https://rufus.akeo.ie/downloads/rufus-2.18.exe).
-
-![](https://rufus.akeo.ie/pics/rufus_en.png)
-
-3. From the Device dropdown list, select your inserted USB drive.
-4. Enter a volume label of your choice.
-5. Ensure the file system is set to **FAT32** and the **Quick Format** option is selected.
-6. Check the **Create a bootable disk using ISO image** box.
-7. Click on the **disk icon** to the right of the previous option. A pop-up field will prompt you to navigate to the download location for your Pop!OS disk image. Select the image and click **Ok**.
-8. Click **Start** and follow the onscreen prompts. The result will be a formatted USB drive ready to boot the Pop!OS installation medium.
-
-***
-
-**From MacOS**
-1. Connect a USB drive to your computer. **Its contents will be erased during this process.** It must be at least 2GB in storage capacity.
-2. Launch **Disk Utility** from **Applications>Utilites** or use Spotlight search.
-![](https://tutorials.ubuntu.com/es6-bundled/src/codelabs/tutorial-create-a-usb-stick-on-macos/img/67997ab997925424.png)
-3. Select the USB drive from the list of external storage devices on the left.
-4. Click the **Erase** button near the top of the window.
-5. In the resulting pop-up menu, choose a volume name, and ensure the format is set to **MS-DOS (FAT)** and the scheme is set to **GUID Partition Map**. Then click **Erase** on the bottom right of the window.
-6. Download, install, and run [Etcher](https://etcher.io/).
-![](https://tutorials.ubuntu.com/es6-bundled/src/codelabs/tutorial-create-a-usb-stick-on-macos/img/3bb88ce0bc88abb3.png)
-7. Click **Select image** and navigate to the Ubuntu image download location. Click **Select drive** and choose your USB storage device. Click **Flash!** and follow the on-screen prompts to create your bootable Ubuntu installation drive.
-
-***
-### Install PopOS! 
-**This process will erase the storage contents of the host computer.** You must have at least 25GB of storage space.
-
-With your formatted Pop!OS installation drive still inserted:
-1. Restart your computer.
-2. **On a Mac**, hold down the **Option/alt (⌥)** key while the computer starts. You'll be presented with a selection of storage media to choose from. Select the your USB drive, usually labelled **EFI Boot** and with a gold/white icon.
-
-   **On a PC**, hold down **F12** while your computer starts. You'll be presented with a list of storage media to choose from, so select your USB drive. Note: The manufacturer of your computer determines the appropriate key to hold down to reach the boot selection menu. If F12 does not work, please consult your computer's manual to find the right key.
-3. Follow the on-screen prompts to select the appropriate installation options for your computer. The Pop!OS installation will guide you through the process, typically 10 minutes.
-
+3. Follow the on-screen prompts to select the appropriate installation options for your computer. The installation wizard will guide you through the process, typically 10 minutes.
 
 ***
 ## Update
@@ -170,11 +129,11 @@ Sample output:
 
 ![](https://github.com/gc-intern/mad-jack/blob/master/d-sample-out.png)
 
-4. Install docker-compose with the following commands
+4. Install docker-compose with the following command
 ```
 sudo curl -L https://github.com/docker/compose/releases/download/1.21.2/docker-compose-$(uname -s)-$(uname -m) -o /usr/local/bin/docker-compose
 ```
-
+And make it executable with:
 ```
 sudo chmod +x /usr/local/bin/docker-compose
 ```
