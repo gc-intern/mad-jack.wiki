@@ -1,4 +1,4 @@
-Incorporating Wi-Fi devices into the safe house system will require the use of non-free software and services, as well as constant connection to the Internet. 
+Incorporating Wi-Fi devices into the safe house system will require the use of non-free software and services, as well as constant connection to the Internet.
 
 ## Smart Bulb
 1. Connect the bulb to an electrical socket. Proceed to turn the bulb on, then off, 10 times to enable device discovery.

@@ -1,4 +1,4 @@
-Many tools used in this project are cross-platform, and users have many choices of software and hardware configurations that will have the same capabilities as the system used in the safe house. The following pages will walk through the setup and configuration of our operating environment. The operating systems used in this instance were PopOS! 17.10 and Ubuntu 16.04. 
+Many tools used in this project are cross-platform, and users have many choices of software and hardware configurations that will have the same capabilities as the system used in the safe house. The following pages will walk through the setup and configuration of our operating environment. The operating systems used in this instance were PopOS! 17.10 and Ubuntu 16.04.
 
 ## Ubuntu Installation
 The Ubuntu version used in this project is 16.04. Canonical has since released a new LTS version, 18.04 (Bionic Beaver). As of this writing, it's believed that there are no compatibility issues between the two releases for the purposes of this project.
@@ -34,14 +34,14 @@ The Ubuntu version used in this project is 16.04. Canonical has since released a
 7. Click **Select image** and navigate to the Linux image download location. Click **Select drive** and choose your USB storage device. Click **Flash!** and follow the on-screen prompts to create your bootable Linux installation drive.
 
 ***
-### Install Ubuntu 16.04 or Pop! OS 
+### Install Ubuntu 16.04 or Pop! OS
 **This process will erase the storage contents of the host computer.** You must have at least 25GB of storage space.
 
 With your formatted Ubuntu installation drive still inserted:
 1. Restart your computer.
 2. **On a Mac**, hold down the **Option/alt (⌥)** key while the computer starts. You'll be presented with a selection of storage media to choose from. Select the your USB drive, usually labeled **EFI Boot** and with a gold/white icon.
 
-   **On a PC**, hold down **F12** while your computer starts. You'll be presented with a list of storage media to choose from, so select your USB drive. 
+   **On a PC**, hold down **F12** while your computer starts. You'll be presented with a list of storage media to choose from, so select your USB drive.
 **Note:** The manufacturer of your computer determines the appropriate key to hold down to reach the boot selection menu. If F12 does not work, please consult your computer's manual to find the right key.
 
 3. Follow the on-screen prompts to select the appropriate installation options for your computer. The installation wizard will guide you through the process, typically 10 minutes.
@@ -87,7 +87,7 @@ sudo apt-get install \
 sudo add-apt-repository \
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
    $(lsb_release -cs) \
-   stable" 
+   stable"
 ```
 
 ### Installation
@@ -115,17 +115,17 @@ Example for 18.04:
 sudo add-apt-repository \
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
    bionic \
-   stable" 
+   stable"
 ```
 
 Then run `sudo apt-get install docker-ce` again.
 
- 
+
 3. You can verify correct installation by entering:
 
 `sudo docker run hello-world`
 
-Sample output: 
+Sample output:
 
 ![](https://github.com/gc-intern/mad-jack/blob/master/d-sample-out.png)
 

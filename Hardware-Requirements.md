@@ -1,7 +1,7 @@
 This page will suggest hardware requirements for computers used in the Safe House project. These recommendations are not set in stone; these are the basic requirements of the more critical applications used in the project. The page will wrap up with the specifications of the machines used in this instance of the project.
 
 ## Domoticz System Requirements
-Domoticz is a relatively lightweight application, and can even run reliably on mobile devices or single-board computers like a Raspberry Pi. 
+Domoticz is a relatively lightweight application, and can even run reliably on mobile devices or single-board computers like a Raspberry Pi.
 The Domoticz  team recommends:
 * Minimum 256MB RAM
 * 200MB free storage space
@@ -30,4 +30,3 @@ Requirements may change depending on the container application being used. Gener
 * Memory: 32GB RAM
 * GPU: NVIDIA Pascal, 256 CUDA cores
 * OS: Ubuntu 16.04 LTS
-

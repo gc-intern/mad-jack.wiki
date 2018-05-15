@@ -51,4 +51,3 @@ Elasticsearch is a powerful, cross-platform, free and open source search engine 
 Kibana is a data visualization plugin for Elasticsearch. It's commonly deployed as part of an ELK stack: Elasticsearch, Logstash (for document parsing), and Kibana. Kibana provides several dashboards for creating pie charts, histograms, or line graphs. Its API also allows for creation of custom data visualizations. It reports in near real time, and includes tools for monitoring and notifying on incoming data. In our setup, Kibana is run from a Docker container.
 * **Download:** https://www.elastic.co/downloads/kibana
 * **Documentation:** https://www.elastic.co/guide/en/kibana/current/index.html
-
