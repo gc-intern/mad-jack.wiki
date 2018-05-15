@@ -15,7 +15,7 @@ The Ubuntu version used in this project is 16.04. Canonical has since released a
 
 3. From the Device dropdown list, select your inserted USB drive.
 4. Enter a volume label of your choice.
-5. Ensure the file system is set to **FAT32**, boot scheme is **MBR**, and the **Quick Format** option is selected.
+5. Ensure the file system is set to **FAT32**, partition scheme is **MBR**, and the **Quick Format** option is selected.
 6. Check the **Create a bootable disk using ISO image** box.
 7. Click on the **disk icon** to the right of the previous option. A pop-up field will prompt you to navigate to the download location for your Ubuntu disk image. Select the image and click **Ok**.
 8. Click **Start** and follow the onscreen prompts. The result will be a formatted USB drive ready to boot the Ubuntu installation medium.
