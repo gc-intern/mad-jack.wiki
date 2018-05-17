@@ -32,14 +32,14 @@ Voice connectivity is enabled by linking your smart assistant account to that of
 If you haven't noticed a trend in the devices we've been using, they're all configured from a smart phone. The camera is no exception, but thankfully we can access its functions remotely from a PC after its initial setup.
 1. Hook the camera up to power; it will automatically power on.
 2. Download the Eye4 app for your smart device.
- * [Android](https://play.google.com/store/apps/details?id=vstc.vscam.client&hl=en_US)
- * [iOS](https://itunes.apple.com/us/app/eye4/id642266858?mt=8)
+    * [Android](https://play.google.com/store/apps/details?id=vstc.vscam.client&hl=en_US)
+    * [iOS](https://itunes.apple.com/us/app/eye4/id642266858?mt=8)
 3. Register for a new account.
 4. Once registered, tap the **+** icon on the top right of your home screen. You will be conveniently presented with a QR code. Tap it to expand, and present it to the camera's lens. The LED on the camera will start flashing. The QR code contains the Wi-Fi SSID and passkey stored internally on the phone.
 5. Give the camera a few minutes to complete connection to the network. Once finished, you will be prompted to finish setup on the Eye4 app, and will then be able to access its video feed. You may change the default login password, which is **admin:888888**, or you may change it as you see fit.
 6. The video feed, as well as camera controls and settings, can be accessed by entering the camera's IP address and port number in a web browser or video player like VLC. However, this can be a little tedious to find since the camera assigns a seemingly random port number for this purpose. You could use something like NMap or tcpdump to try to find it, but VStarCam also provides a desktop application (not advertised in the product packaging, mind) for this very purpose. On separate machine (or VM) running Windows or MacOS, download, unzip and run the IP Camera Finder tool.
- * [Windows](http://download2.eye4.cn/download2/application/app-find-vstarcam.zip)
- * [MacOS](http://download2.eye4.cn/download2/application/app-Find-T-Mac.zip)
+   * [Windows](http://download2.eye4.cn/download2/application/app-find-vstarcam.zip)
+   * [MacOS](http://download2.eye4.cn/download2/application/app-Find-T-Mac.zip)
 7. Click **Find** in the bottom of the window, and the tool will search the network for your camera, and display the available port number to access its web UI. Use this full URL to access the camera. You will be prompted for a user name and password. Again, the default is **admin:888888**
 8. To access the videostream, open a video player with network streaming capabilities such as VLC, and enter the following when prompted for a URL:
 `rtsp://username:password@camera.ip.address:/udp/av0_0`.
