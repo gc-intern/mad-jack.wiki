@@ -3,8 +3,8 @@ Incorporating Wi-Fi devices into the safe house system will require the use of n
 ## Smart Bulb
 1. Connect the bulb to a light socket. Proceed to turn the bulb on, then off, 10 times to enable device discovery. The bulb will begin flashing to confirm discovery mode.
 2. On a smartphone connected to the safe house's Wi-Fi network, run the **Smart Life** application. Register for a free account if you haven't already.
- * [iOS](https://itunes.apple.com/us/app/smart-life-smart-living/id1115101477?mt=8)
- * [Android](https://play.google.com/store/apps/details?id=com.tuya.smartlife&hl=en_US)
+   * [iOS](https://itunes.apple.com/us/app/smart-life-smart-living/id1115101477?mt=8)
+   * [Android](https://play.google.com/store/apps/details?id=com.tuya.smartlife&hl=en_US)
 4. From your home screen, tap the **Add Devices**. Choose **Lighting Devices** on the next screen.
 5. Confirm the rapidly flashing light on the app. The app will now search your network. Complete setup within the application.
 
