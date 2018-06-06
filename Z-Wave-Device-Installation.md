@@ -1,4 +1,4 @@
-With Domoticz up and running, you may proceed to adding your first devices to the safe house security system. This page will outline the steps to add your Z-Wave devices to communicate with Domoticz. While it's possible to accomplish this entirely through the Domoticz dashboard, the following steps will follow recommendations from the manufacturer's documentation since their method produces clearer signs of successful pairing.
+With Domoticz up and running, you may proceed to adding your first devices to the safe house security system. This page will outline the steps to add your Z-Wave devices to communicate with Domoticz. While it's possible to accomplish this entirely through the Domoticz dashboard, the following steps will follow recommendations from the manufacturer since their method produces clearer signs of successful pairing.
 
 The page will first provide a walk through on installing your Aeotec Z-Stick controller, and will then describe the integration of the two types of motion sensors into the Domoticz system. Finally, some suggestions on cleanup are provided to make data gathering simpler.
 
